@@ -1,0 +1,21 @@
+# Virtual Environment
+venv/
+.venv/
+ENV/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# OS metadata
+.DS_Store
+Thumbs.db
+.DS_Store?
+ehthumbs.db
+
+# Temporary/Debug files
+/tmp/
+*.log
+*.yaml.tmp
+*temp.yaml
